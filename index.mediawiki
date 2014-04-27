@@ -1,3 +1,15 @@
 __TOC__
 
 ==TODO list==
+* Pobacati sve u jedan word i srediti numeraciju
+* Napravit export VisualParadigm grafova u vecoj kvaliteti?
+
+
+
+==Testiranja==
+*Testiran EER model v0.5 - OK
+*Testiran EER model v0.6@Public_server - OK
+
+
+
+2b OR ! 2b=?
