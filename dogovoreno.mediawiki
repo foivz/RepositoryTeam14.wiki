@@ -4,6 +4,11 @@ __TOC__
 Projekt u stilu NetFlix-a.
 Radimo samo na podrucju RH.
 
+
+==Napomene==
+*Korisnici se prate takoder po IP adresi!!!
+*
+
 ==Clanarina==
 *Dnevna
 *Mjesecna
@@ -46,4 +51,35 @@ Radimo samo na podrucju RH.
 *ulica
 *kucni_broj
 
-==
+===Tablica(posudba)===
+*film //FK@id_film(filmovi)
+*korisnik //FK@id_korisnik(korisnik)
+*datum  
+
+===Tablica(filmovi)===
+*id_film //PK
+*naziv filma
+*jezik
+*id_titlovi //PK
+*godina
+*zemlja
+*trajanje
+
+===Tablica(glumci)===
+*id_glumac //PK
+*ime
+*prezime
+*datum_rodenja
+*nacionalnost
+
+===Tablica(redatelji)
+*id_redatelj //PK
+*ime
+*prezime
+*datum_rodenja
+*nacionalnost
+
+===Tablica(zanrovi)
+*id_zanr //PK
+*naziv
+*opis
