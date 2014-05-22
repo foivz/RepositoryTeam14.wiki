@@ -33,7 +33,7 @@ Radimo samo na podrucju RH.
 *model //FK@id_model(model)
 *datum_aktivacije
 *datum_deaktivacije
-*aktivacija(auto inc.)  //INDEX
+*aktivacija(auto inc.)  //INDEX Triger za provjeru
 
 ===Tablica(korisnik)===
 *id_korisnik //PK
@@ -45,11 +45,11 @@ Radimo samo na podrucju RH.
 *status //vecim brojem korisnika biti ce potrebno raditi 5* veci broj upita(querry-a)
 
 ===Tablica(adresa)===
-*id_adresa //PK
-*postanski_broj
+*idAdresa //PK
+*postanskiBroj
 *mjesto //manja mjesta unutar postanskog broja Otrovanec-Pitomaca
 *ulica
-*kucni_broj
+*kucniBroj
 
 ===Tablica(posudba)===
 *film //FK@id_film(filmovi)
@@ -58,29 +58,57 @@ Radimo samo na podrucju RH.
 
 
 ===Tablica(filmovi)===
-*id_film //PK
+*idFilm //PK
 *naziv filma
 *jezik
-*id_titlovi //PK
 *godina
 *zemlja
 *trajanje
+*distributer //PK
+*opis
+
+===Tablica(filmGlumci)===
+*idFilm //FK
+*idGlumac //FK
 
 ===Tablica(glumci)===
-*id_glumac //PK
+*idGlumac //PK
+*ime
+*prezime
+*datumRodenja
+
+===Tablica(glumciNacionalnost)===idn
+*idGlumac //FK
+*idNacionalnost //FK
+
+===TAblica(nacionalnost)===
+*idNacionalnost //PK
+*nacionalnost
+
+===Tablica(filmRedatelj)===
+*idFilma //FK
+*idRedatelj //FK
+
+===Tablica(redatelj)===
+*idRedatelj //PK
 *ime
 *prezime
 *datum_rodenja
-*nacionalnost
 
-===Tablica(redatelji)===
-*id_redatelj //PK
-*ime
-*prezime
-*datum_rodenja
-*nacionalnost
 
-===Tablica(zanrovi)===
-*id_zanr //PK
+===Tablica(filmZanr)===
+*idFilm //FK
+*idZand //FK
+
+===Tablica(zanr)===
+*idZanr //PK
 *naziv
 *opis
+
+===Tablica(titloviFilm)
+*idTita //FK
+*idFilm //FK
+
+===TAblica(titlovi)===
+*idTitla //PK
+*jezik
