@@ -54,7 +54,8 @@ Radimo samo na podrucju RH.
 ===Tablica(posudba)===
 *film //FK@id_film(filmovi)
 *korisnik //FK@id_korisnik(korisnik)
-*datum  
+*datum  //u datum se upisuje samo datum kada je preuzet film 
+
 
 ===Tablica(filmovi)===
 *id_film //PK
