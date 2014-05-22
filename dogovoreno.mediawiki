@@ -72,14 +72,14 @@ Radimo samo na podrucju RH.
 *datum_rodenja
 *nacionalnost
 
-===Tablica(redatelji)
+===Tablica(redatelji)===
 *id_redatelj //PK
 *ime
 *prezime
 *datum_rodenja
 *nacionalnost
 
-===Tablica(zanrovi)
+===Tablica(zanrovi)===
 *id_zanr //PK
 *naziv
 *opis
