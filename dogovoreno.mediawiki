@@ -66,6 +66,7 @@ Radimo samo na podrucju RH.
 *trajanje
 *distributer //PK
 *opis
+*lokacija //URL://path//file
 
 ===Tablica(filmGlumci)===
 *idFilm //FK
