@@ -1,6 +1,7 @@
 __TOC__
 
 ==FFserver==
+
 **ffserver** is a streaming server for both audio and video. It supports several live feeds, streaming from files and time shifting on live feeds. You can seek to positions in the past on each live feed, provided you specify a big enough feed storage.
 
 **ffserver** is configured through a configuration file, which is read at startup. If not explicitly specified, it will read from ‘/etc/ffserver.conf’.
