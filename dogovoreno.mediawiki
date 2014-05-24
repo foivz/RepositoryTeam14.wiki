@@ -77,7 +77,7 @@ Radimo samo na podrucju RH.
 *prezime
 *datumRodenja
 
-===Tablica(glumciNacionalnost)===idn
+===Tablica(glumciNacionalnost)===
 *idGlumac //FK
 *idNacionalnost //FK
 
@@ -105,7 +105,7 @@ Radimo samo na podrucju RH.
 *naziv
 *opis
 
-===Tablica(titloviFilm)
+===Tablica(titloviFilm)===
 *idTita //FK
 *idFilm //FK
 
